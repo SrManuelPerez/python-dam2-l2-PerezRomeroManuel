@@ -1,0 +1,9 @@
+Hazme un programa de python que cumpla lo siguiente:
+- Es un programa de gestion de una biblioteca cuya partes principales sea un diccinario de libros/disponibilidad
+- Insertar, modificar y eliminar registros
+- Necesita calcular al menos una metrica (% de libros en prestamo por ejemplo)
+- Usar un bucle for para recorrer las claves y los valores
+- Tambien quiero que contenga autores en el diccionario
+- Un filtro para ordernarlos alfabeticamente, por autor, etc...
+- Exportacion a csv para almacenar los datos.
+- Importar el csv de biblioteca

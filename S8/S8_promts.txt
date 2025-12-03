@@ -1,0 +1,8 @@
+Necesito un programa de python con las siguientes caracteristicas: 
+- Es una estructura que contiene varios registros 
+- Cada registro debe ser un diccionario con al menos tres campos 
+- Implementar CRUD - Calcular estadistica 
+- Control de errores: Duplicados, vacios, tipos incorrectos etc... 
+- Menu interacctivo
+
+Va a ser sobre peliculas La entrada seran peliculas con los campos, [Vista, Pendiente], Conexion con la base de datos de TMDB con su rating, y el director que tambien lo cojera de la api

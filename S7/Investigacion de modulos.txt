@@ -1,0 +1,52 @@
+ Módulo estándar: math
+
+El módulo math proporciona funciones matemáticas básicas y avanzadas.
+Funciones relevantes
+
+    math.sqrt(x) → Devuelve la raíz cuadrada de x.
+
+    math.factorial(x) → Devuelve el factorial de x.
+
+    math.pi → Constante matemática π (3.14159…).
+
+Ejemplo de uso
+
+import math
+
+# Calcular raíz cuadrada
+print("Raíz cuadrada de 16:", math.sqrt(16))
+
+# Calcular factorial
+print("Factorial de 5:", math.factorial(5))
+
+# Usar pi para calcular área de un círculo
+radio = 3
+area = math.pi * (radio ** 2)
+print("Área de un círculo de radio 3:", area)
+
+Módulo no estándar: requests
+
+El módulo requests (se instala con pip install requests) permite realizar peticiones HTTP de forma sencilla.
+Funciones relevantes
+
+    requests.get(url) → Realiza una petición GET a una URL.
+
+    response.status_code → Devuelve el código de estado de la respuesta (200 = OK).
+
+    response.json() → Convierte la respuesta en formato JSON a un diccionario de Python.
+
+Ejemplo de uso
+
+import requests
+
+# Hacer una petición GET a una API pública
+url = "https://jsonplaceholder.typicode.com/todos/1"
+response = requests.get(url)
+
+# Verificar estado
+print("Código de estado:", response.status_code)
+
+# Mostrar contenido en JSON
+if response.status_code == 200:
+    data = response.json()
+    print("Título de la tarea:", data["title"])
